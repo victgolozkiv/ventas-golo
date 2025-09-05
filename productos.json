@@ -1,0 +1,92 @@
+[
+    {
+        "codigo": "ARROZ1KG",
+        "nombre": "Arroz 1kg",
+        "precio": 25.5,
+        "existencias": 11
+    },
+    {
+        "codigo": "FRIJOL1KG",
+        "nombre": "Frijol 1kg",
+        "precio": 35.0,
+        "existencias": 9
+    },
+    {
+        "codigo": "HUEVOCAR",
+        "nombre": "Huevo Cart\u00c3\u00b3n 30pz",
+        "precio": 95.0,
+        "existencias": 8
+    },
+    {
+        "codigo": "TORTMAIZ",
+        "nombre": "Tortilla de Ma\u00c3\u00adz 1kg",
+        "precio": 18.0,
+        "existencias": 20
+    },
+    {
+        "codigo": "LECHE1L",
+        "nombre": "Leche Entera 1L",
+        "precio": 26.5,
+        "existencias": 10
+    },
+    {
+        "codigo": "SAL1KG",
+        "nombre": "Sal 1kg",
+        "precio": 12.0,
+        "existencias": 5
+    },
+    {
+        "codigo": "AZUCAR1KG",
+        "nombre": "Az\u00c3\u00bacar 1kg",
+        "precio": 28.0,
+        "existencias": 7
+    },
+    {
+        "codigo": "ACEITE1L",
+        "nombre": "Aceite Vegetal 1L",
+        "precio": 45.0,
+        "existencias": 9
+    },
+    {
+        "codigo": "SOPAMARUCA",
+        "nombre": "Sopa Maruchan",
+        "precio": 15.0,
+        "existencias": 25
+    },
+    {
+        "codigo": "SABRITAS",
+        "nombre": "Sabritas 45g",
+        "precio": 18.0,
+        "existencias": 30
+    },
+    {
+        "codigo": "COCACOLA600",
+        "nombre": "Coca-Cola 600ml",
+        "precio": 20.0,
+        "existencias": 0
+    },
+    {
+        "codigo": "AGUA500",
+        "nombre": "Agua 500ml",
+        "precio": 10.0,
+        "existencias": 3
+    },
+    {
+        "codigo": "GALLETAS",
+        "nombre": "Galletas Emperador",
+        "precio": 14.5,
+        "existencias": 2
+    },
+    {
+        "codigo": "ATUNLATA",
+        "nombre": "At\u00c3\u00ban en Lata",
+        "precio": 22.0,
+        "existencias": 1
+    },
+    {
+        "codigo": "PAPELHIG",
+        "nombre": "Papel Higi\u00c3\u00a9nico 4 rollos",
+        "precio": 45.0,
+        "existencias": 6
+    }
+]
